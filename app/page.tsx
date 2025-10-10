@@ -17,6 +17,7 @@ import {
   Workflow,
 } from "lucide-react"
 
+
 export default function HomePage() {
   const sections = [
     {
@@ -139,7 +140,7 @@ export default function HomePage() {
       <header className="border-b border-border bg-card sticky top-0 z-50">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center gap-3">
-            <Shield className="w-8 h-8 text-primary" />
+            <img src="/logo.png" alt="Wazuh Logo" className="h-8 w-15" />
             <h1 className="text-2xl font-bold text-foreground">Wazuh Documentation</h1>
           </div>
         </div>
