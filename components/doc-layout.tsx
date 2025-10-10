@@ -3,7 +3,7 @@
 import { type ReactNode, useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Shield, ChevronRight, Menu, X, Home } from "lucide-react"
+import { ChevronRight, Menu, X, Home } from "lucide-react"
 import { ExportButton } from "./export-button"
 
 interface NavItem {
@@ -48,7 +48,7 @@ export function DocLayout({ children, title, breadcrumbs }: DocLayoutProps) {
       <header className="border-b border-border bg-card sticky top-0 z-50">
         <div className="px-6 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
-            <Shield className="w-7 h-7 text-primary" />
+            <img src="/wazuh-logo.jpg" alt="Wazuh Logo" className="w-10 h-10 object-contain" />
             <span className="text-xl font-bold text-foreground">Wazuh Documentation</span>
           </Link>
           <div className="flex items-center gap-2">

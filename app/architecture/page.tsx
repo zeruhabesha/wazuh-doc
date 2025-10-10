@@ -18,7 +18,7 @@ export default function ArchitecturePage() {
             <li>Wazuh dashboard for alerting and visualization</li>
           </ol>
           <ExpandableImage
-            src="/wazuh-system-architecture-diagram-showing-agent-se.jpg"
+            src="/deployment-architecture1.png"
             alt="Wazuh System Architecture Diagram"
             caption="System Architecture Diagram - Click to expand"
             className="my-8"

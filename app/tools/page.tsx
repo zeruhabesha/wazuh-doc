@@ -1,4 +1,5 @@
 import { DocLayout } from "@/components/doc-layout"
+import { ExpandableImage } from "@/components/expandable-image"
 
 export default function ToolsPage() {
   return (
@@ -8,7 +9,12 @@ export default function ToolsPage() {
           This page provides a comprehensive overview of all Wazuh tools, their descriptions, and supported
           installations.
         </p>
-
+<ExpandableImage
+            src="/tool.png"
+            alt="Wazuh Agent Architecture"
+            caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+            className="my-6"
+          />
         <div className="overflow-x-auto">
           <table>
             <thead>

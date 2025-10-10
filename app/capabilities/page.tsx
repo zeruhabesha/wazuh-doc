@@ -1,4 +1,5 @@
 import { DocLayout } from "@/components/doc-layout"
+import { ExpandableImage } from "@/components/expandable-image"
 
 export default function CapabilitiesPage() {
   return (
@@ -7,6 +8,12 @@ export default function CapabilitiesPage() {
         {/* File Integrity Monitoring */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">File Integrity Monitoring</h2>
+          <ExpandableImage
+                      src="/fim.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <div className="space-y-4 text-foreground/90 leading-relaxed">
             <p>
               The FIM module runs periodic scans on specific paths and monitors specific directories for changes in real
@@ -43,6 +50,12 @@ export default function CapabilitiesPage() {
         {/* Malware Detection */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Malware Detection</h2>
+          <ExpandableImage
+                      src="/md.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <p className="text-foreground/90 leading-relaxed">
             Wazuh uses the Rootcheck module to detect anomalies that might indicate the presence of malware in an
             endpoint.
@@ -52,6 +65,12 @@ export default function CapabilitiesPage() {
         {/* SCA Assessment */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">SCA Assessment</h2>
+          <ExpandableImage
+                      src="/sca.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <p className="text-foreground/90 leading-relaxed">
             Security Configuration Assessment (SCA) evaluates system configurations against security policies and
             compliance standards.
@@ -61,6 +80,12 @@ export default function CapabilitiesPage() {
         {/* Active Response */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Active Response</h2>
+          <ExpandableImage
+                      src="/ar.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <div className="space-y-4 text-foreground/90 leading-relaxed">
             <h3 className="text-xl font-semibold text-foreground">Types of Active Response</h3>
             <p>An active response can either be:</p>
@@ -79,6 +104,12 @@ export default function CapabilitiesPage() {
         {/* Log Data Collection */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Log Data Collection</h2>
+          <ExpandableImage
+                      src="/logdata.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <p className="text-foreground/90 leading-relaxed">
             Wazuh agents collect and forward log data from various sources to the Wazuh manager for analysis and
             correlation.
@@ -88,6 +119,18 @@ export default function CapabilitiesPage() {
         {/* Vulnerability Detection */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Vulnerability Detection</h2>
+          <ExpandableImage
+                      src="/vd.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
+                     <ExpandableImage
+                      src="/vd1.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <p className="text-foreground/90 leading-relaxed">
             The vulnerability detection module identifies known vulnerabilities in installed software packages by
             correlating system inventory with vulnerability databases.
@@ -97,6 +140,12 @@ export default function CapabilitiesPage() {
         {/* Command Monitoring */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Command Monitoring</h2>
+          <ExpandableImage
+                      src="/comand.png"
+                      alt="Wazuh Agent Architecture"
+                      caption="Wazuh Agent Architecture - Shows agent modules and data flow"
+                      className="my-6"
+                    />
           <p className="text-foreground/90 leading-relaxed">
             Command monitoring allows Wazuh to execute commands on monitored endpoints and collect their output for
             analysis and alerting.

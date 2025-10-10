@@ -18,7 +18,7 @@ export default function FIMDatabasePage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">ER-Diagram</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=500&width=1000"
+            src="/fimerdiagram.png"
             alt="FIM Database ER-Diagram"
             caption="Entity-Relationship diagram showing FIM database structure - Click to expand"
           />
@@ -30,7 +30,7 @@ export default function FIMDatabasePage() {
             Database Synchronization Between Manager and Agent
           </h2>
           <ExpandableImage
-            src="/placeholder.svg?height=600&width=1000"
+            src="/fimsequence.png"
             alt="Database Synchronization Sequence Diagram"
             caption="Flow diagram showing synchronization process between Wazuh manager and agent - Click to expand"
           />
@@ -40,7 +40,7 @@ export default function FIMDatabasePage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">FIM Sequence Diagram</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=600&width=1000"
+            src="/fimsequence1.png"
             alt="FIM Process Sequence Diagram"
             caption="Complete sequence diagram of File Integrity Monitoring operations - Click to expand"
           />
