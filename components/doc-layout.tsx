@@ -4,6 +4,7 @@ import { type ReactNode, useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Shield, ChevronRight, Menu, X, Home } from "lucide-react"
+import { ExportButton } from "./export-button"
 
 interface NavItem {
   title: string
@@ -19,8 +20,14 @@ const navigation: NavItem[] = [
   { title: "Tools Overview", href: "/tools" },
   { title: "Capabilities", href: "/capabilities" },
   { title: "FIM Database", href: "/fim-database" },
+  { title: "FIM Architecture", href: "/fim-architecture" },
+  { title: "SysCollector Overview", href: "/syscollector" },
+  { title: "SysCollector Database", href: "/syscollector-database" },
+  { title: "SysCollector Architecture", href: "/syscollector-architecture" },
   { title: "Centralized Configuration", href: "/centralized-config" },
   { title: "Metrics", href: "/metrics" },
+  { title: "Dashboard Workflow", href: "/dashboard-workflow" },
+  { title: "Dashboard Integration", href: "/dashboard-integration" },
   { title: "Codebase Structure", href: "/codebase" },
   { title: "Installed Artifacts", href: "/artifacts" },
 ]
@@ -44,13 +51,16 @@ export function DocLayout({ children, title, breadcrumbs }: DocLayoutProps) {
             <Shield className="w-7 h-7 text-primary" />
             <span className="text-xl font-bold text-foreground">Wazuh Documentation</span>
           </Link>
-          <button
-            onClick={() => setSidebarOpen(!sidebarOpen)}
-            className="lg:hidden p-2 hover:bg-muted rounded-lg transition-colors"
-            aria-label="Toggle menu"
-          >
-            {sidebarOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          <div className="flex items-center gap-2">
+            {pathname !== "/" && <ExportButton pageTitle={title} />}
+            <button
+              onClick={() => setSidebarOpen(!sidebarOpen)}
+              className="lg:hidden p-2 hover:bg-muted rounded-lg transition-colors"
+              aria-label="Toggle menu"
+            >
+              {sidebarOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </header>
 

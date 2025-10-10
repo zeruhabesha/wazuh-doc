@@ -1,4 +1,5 @@
 import { DocLayout } from "@/components/doc-layout"
+import { ExpandableImage } from "@/components/expandable-image"
 
 export default function FIMDatabasePage() {
   return (
@@ -16,24 +17,11 @@ export default function FIMDatabasePage() {
         {/* ER Diagram */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">ER-Diagram</h2>
-          <div className="bg-muted border-2 border-dashed border-border rounded-lg p-12 flex flex-col items-center justify-center min-h-[400px]">
-            <div className="text-center space-y-3">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"
-                  />
-                </svg>
-              </div>
-              <p className="text-sm font-medium text-muted-foreground">FIM Database ER-Diagram</p>
-              <p className="text-xs text-muted-foreground">
-                Entity-Relationship diagram showing FIM database structure
-              </p>
-            </div>
-          </div>
+          <ExpandableImage
+            src="/placeholder.svg?height=500&width=1000"
+            alt="FIM Database ER-Diagram"
+            caption="Entity-Relationship diagram showing FIM database structure - Click to expand"
+          />
         </section>
 
         {/* Sequence Diagram for Database Synchronization */}
@@ -41,47 +29,21 @@ export default function FIMDatabasePage() {
           <h2 className="text-2xl font-bold text-foreground mb-4">
             Database Synchronization Between Manager and Agent
           </h2>
-          <div className="bg-muted border-2 border-dashed border-border rounded-lg p-12 flex flex-col items-center justify-center min-h-[500px]">
-            <div className="text-center space-y-3">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"
-                  />
-                </svg>
-              </div>
-              <p className="text-sm font-medium text-muted-foreground">Database Synchronization Sequence Diagram</p>
-              <p className="text-xs text-muted-foreground">
-                Flow diagram showing synchronization process between Wazuh manager and agent
-              </p>
-            </div>
-          </div>
+          <ExpandableImage
+            src="/placeholder.svg?height=600&width=1000"
+            alt="Database Synchronization Sequence Diagram"
+            caption="Flow diagram showing synchronization process between Wazuh manager and agent - Click to expand"
+          />
         </section>
 
         {/* FIM Sequence Diagram */}
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">FIM Sequence Diagram</h2>
-          <div className="bg-muted border-2 border-dashed border-border rounded-lg p-12 flex flex-col items-center justify-center min-h-[500px]">
-            <div className="text-center space-y-3">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
-                <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
-                  />
-                </svg>
-              </div>
-              <p className="text-sm font-medium text-muted-foreground">FIM Process Sequence Diagram</p>
-              <p className="text-xs text-muted-foreground">
-                Complete sequence diagram of File Integrity Monitoring operations
-              </p>
-            </div>
-          </div>
+          <ExpandableImage
+            src="/placeholder.svg?height=600&width=1000"
+            alt="FIM Process Sequence Diagram"
+            caption="Complete sequence diagram of File Integrity Monitoring operations - Click to expand"
+          />
         </section>
 
         {/* Note */}

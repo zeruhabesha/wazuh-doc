@@ -1,5 +1,5 @@
 import { DocLayout } from "@/components/doc-layout"
-import { ImageIcon } from "lucide-react"
+import { ExpandableImage } from "@/components/expandable-image"
 
 export default function ComponentsPage() {
   return (
@@ -7,11 +7,12 @@ export default function ComponentsPage() {
       <div className="space-y-8">
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Functional Diagram Overview</h2>
-          <div className="bg-muted border-2 border-dashed border-border rounded-lg p-12 flex flex-col items-center justify-center gap-4 my-6">
-            <ImageIcon className="w-16 h-16 text-muted-foreground" />
-            <p className="text-muted-foreground font-medium">Wazuh Functional Diagram</p>
-            <p className="text-sm text-muted-foreground">Place your functional diagram image here</p>
-          </div>
+          <ExpandableImage
+            src="/placeholder.svg?height=600&width=1200"
+            alt="Wazuh Functional Diagram"
+            caption="Wazuh Functional Diagram - Click to expand"
+            className="my-6"
+          />
         </section>
 
         <section>

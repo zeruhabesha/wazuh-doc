@@ -1,5 +1,21 @@
 import Link from "next/link"
-import { Shield, FileCode, Layers, Server, Wrench, Archive, Database, Settings, Activity, Zap } from "lucide-react"
+import {
+  Shield,
+  FileCode,
+  Layers,
+  Server,
+  Wrench,
+  Archive,
+  Database,
+  Settings,
+  Activity,
+  Zap,
+  FileSearch,
+  Cpu,
+  Network,
+  LayoutDashboard,
+  Workflow,
+} from "lucide-react"
 
 export default function HomePage() {
   const sections = [
@@ -46,6 +62,34 @@ export default function HomePage() {
       color: "bg-teal-50 text-teal-600",
     },
     {
+      title: "FIM Architecture",
+      description: "Detailed FIM architecture with dual event system and synchronization protocol",
+      icon: FileSearch,
+      href: "/fim-architecture",
+      color: "bg-violet-50 text-violet-600",
+    },
+    {
+      title: "SysCollector Overview",
+      description: "System inventory collection overview with sequence diagrams and workflows",
+      icon: Cpu,
+      href: "/syscollector",
+      color: "bg-sky-50 text-sky-600",
+    },
+    {
+      title: "SysCollector Database",
+      description: "Complete database schema for system inventory including hardware, packages, and processes",
+      icon: Database,
+      href: "/syscollector-database",
+      color: "bg-lime-50 text-lime-600",
+    },
+    {
+      title: "SysCollector Architecture",
+      description: "Detailed syscollector architecture with event flow and synchronization mechanisms",
+      icon: Network,
+      href: "/syscollector-architecture",
+      color: "bg-fuchsia-50 text-fuchsia-600",
+    },
+    {
       title: "Centralized Configuration",
       description: "Overview of Wazuh centralized configuration management system",
       icon: Settings,
@@ -58,6 +102,20 @@ export default function HomePage() {
       icon: Activity,
       href: "/metrics",
       color: "bg-pink-50 text-pink-600",
+    },
+    {
+      title: "Dashboard Workflow",
+      description: "User navigation flow, module selection, data fetching, and analyst decision workflows",
+      icon: Workflow,
+      href: "/dashboard-workflow",
+      color: "bg-indigo-50 text-indigo-600",
+    },
+    {
+      title: "Dashboard Integration",
+      description: "Deployment runbook for integrating Kibana Dashboard with Wazuh Manager and Indexer",
+      icon: LayoutDashboard,
+      href: "/dashboard-integration",
+      color: "bg-blue-50 text-blue-600",
     },
     {
       title: "Codebase Structure",
@@ -149,11 +207,29 @@ export default function HomePage() {
             <Link href="/fim-database" className="text-primary hover:underline font-medium">
               → Explore FIM Database Structure
             </Link>
+            <Link href="/fim-architecture" className="text-primary hover:underline font-medium">
+              → Explore FIM Architecture
+            </Link>
+            <Link href="/syscollector" className="text-primary hover:underline font-medium">
+              → Explore SysCollector Overview
+            </Link>
+            <Link href="/syscollector-database" className="text-primary hover:underline font-medium">
+              → Explore SysCollector Database
+            </Link>
+            <Link href="/syscollector-architecture" className="text-primary hover:underline font-medium">
+              → Explore SysCollector Architecture
+            </Link>
             <Link href="/centralized-config" className="text-primary hover:underline font-medium">
               → Understand Centralized Configuration
             </Link>
             <Link href="/metrics" className="text-primary hover:underline font-medium">
               → Review Wazuh Metrics
+            </Link>
+            <Link href="/dashboard-workflow" className="text-primary hover:underline font-medium">
+              → Explore Dashboard Workflow
+            </Link>
+            <Link href="/dashboard-integration" className="text-primary hover:underline font-medium">
+              → Learn Dashboard Integration
             </Link>
           </div>
         </div>

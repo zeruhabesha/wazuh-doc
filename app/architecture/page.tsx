@@ -1,5 +1,5 @@
 import { DocLayout } from "@/components/doc-layout"
-import { ImageIcon } from "lucide-react"
+import { ExpandableImage } from "@/components/expandable-image"
 
 export default function ArchitecturePage() {
   return (
@@ -17,11 +17,12 @@ export default function ArchitecturePage() {
             <li>Wazuh indexer which store the analyzed data</li>
             <li>Wazuh dashboard for alerting and visualization</li>
           </ol>
-          <div className="bg-muted border-2 border-dashed border-border rounded-lg p-12 flex flex-col items-center justify-center gap-4 my-8">
-            <ImageIcon className="w-16 h-16 text-muted-foreground" />
-            <p className="text-muted-foreground font-medium">System Architecture Diagram</p>
-            <p className="text-sm text-muted-foreground">Place your architecture diagram image here</p>
-          </div>
+          <ExpandableImage
+            src="/wazuh-system-architecture-diagram-showing-agent-se.jpg"
+            alt="Wazuh System Architecture Diagram"
+            caption="System Architecture Diagram - Click to expand"
+            className="my-8"
+          />
           <div className="bg-blue-50 border-l-4 border-primary p-4 rounded">
             <p className="text-sm text-foreground">
               <strong>Note:</strong> Wazuh also supports agentless monitoring for systems and devices where installing
