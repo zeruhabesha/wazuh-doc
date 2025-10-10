@@ -19,7 +19,7 @@ export default function DashboardWorkflowPage() {
         <section>
           <h2 className="text-2xl font-semibold text-foreground mb-4">Workflow Diagram</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=600&width=1200"
+            src="/dashboard.jpg"
             alt="Wazuh Dashboard Workflow Diagram"
             caption="Complete workflow showing user navigation, module selection, data fetching, and analyst actions"
           />

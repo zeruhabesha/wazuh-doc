@@ -17,7 +17,7 @@ export default function MetricsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Wazuh-Remoted Received</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=400&width=1000"
+            src="/remote.png"
             alt="Wazuh-Remoted Received Metrics"
             caption="Metrics chart showing messages received by wazuh-remoted daemon - Click to expand"
           />
@@ -27,7 +27,7 @@ export default function MetricsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Wazuh-Remoted Send</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=400&width=1000"
+            src="/remotesend.png"
             alt="Wazuh-Remoted Send Metrics"
             caption="Metrics chart showing messages sent by wazuh-remoted daemon - Click to expand"
           />
@@ -37,7 +37,7 @@ export default function MetricsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Wazuh-Analysisd Received</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=400&width=1000"
+            src="/analysis.png"
             alt="Wazuh-Analysisd Received Metrics"
             caption="Metrics chart showing events received by wazuh-analysisd daemon - Click to expand"
           />
@@ -47,7 +47,7 @@ export default function MetricsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Wazuh-Analysisd Localfile</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=400&width=1000"
+            src="/analysis1.png"
             alt="Wazuh-Analysisd Localfile Metrics"
             caption="Metrics chart showing local file processing by wazuh-analysisd - Click to expand"
           />
@@ -57,7 +57,7 @@ export default function MetricsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">Wazuh-Analysisd Send</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=400&width=1000"
+            src="/analysis2.png"
             alt="Wazuh-Analysisd Send Metrics"
             caption="Metrics chart showing alerts sent by wazuh-analysisd daemon - Click to expand"
           />

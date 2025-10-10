@@ -22,7 +22,7 @@ export default function DashboardIntegrationPage() {
         <section>
           <h2 className="text-2xl font-semibold text-foreground mb-4">Integration Diagram</h2>
           <ExpandableImage
-            src="/placeholder.svg?height=700&width=1400"
+            src="/integration.jpg"
             alt="Wazuh Dashboard Integration Diagram"
             caption="Complete integration flow showing setup, validation gates, and troubleshooting paths"
           />
